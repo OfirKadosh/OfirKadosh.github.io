@@ -20,11 +20,11 @@ window.PROJECTS = [
         url: 'https://river-calculator.onrender.com'
       },
       {
-        name: 'River Bankroll', status: 'dev', statusText: 'בפיתוח', image: 'img/bankroll.jpg',
+        name: 'River Bankroll', status: 'live', statusText: 'באוויר · בטא', image: 'img/bankroll.jpg',
         description: 'יומן בנקרול פרטי: תוצאות, הפקדות ומשיכות, יתרה וגרפים.'
       },
       {
-        name: 'River Home Cash', status: 'dev', statusText: 'בפיתוח', image: 'img/home-cash.jpg',
+        name: 'River Home Cash', status: 'live', statusText: 'באוויר · בטא', image: 'img/home-cash.jpg',
         description: 'ניהול משחק קאש ביתי: כניסות, ריבאיים, יציאות וחישוב מי מעביר למי.'
       },
       {
