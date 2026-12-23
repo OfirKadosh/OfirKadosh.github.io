@@ -28,7 +28,7 @@
   const narrate = () => {
     show();
     $('voice-note').textContent = '';
-    audio.src = `audio/${index + 1}.m4a`;
+    audio.src = `audio/${index + 1}.m4a?v=2`;
     audio.play().catch(() => {
       stop();
       $('voice-note').textContent = 'ההקלטה לא נטענה. אפשר לעבור בין השלבים עם הקודם והבא.';
