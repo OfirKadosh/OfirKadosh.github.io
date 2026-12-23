@@ -41,7 +41,7 @@ window.PROJECTS = [
     name: 'Touchline Career',
     tagline: 'משחק ניהול כדורגל לנייד, שעובד גם בלי אינטרנט',
     description: 'קריירת מאמן לשחקן יחיד: בחירת מועדון, הרכב וטקטיקה, משחק חי במגרש דו-ממדי, שוק העברות, עונות עם עליות וירידות וגביעים אירופיים. האפליקציה ניתנת להתקנה (PWA) והשמירה נשארת במכשיר.',
-    status: 'live', statusText: 'באוויר · אלפא',
+    status: 'live', statusText: 'באוויר · בטא',
     tech: ['React', 'TypeScript', 'Vite', 'PWA'],
     accent: '#2f8f5b',
     images: [
