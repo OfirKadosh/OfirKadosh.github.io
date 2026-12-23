@@ -11,7 +11,7 @@ window.PROJECTS = [
     products: [
       {
         name: 'River Solver', status: 'live', statusText: 'באוויר · בטא', image: 'img/solver.jpg',
-        description: 'אקוויטי, ICM, טווחים, פתרון אסטרטגיות ותרגול החלטות בריבר.',
+        description: 'אקוויטי, ICM, טווחים, פתרון אסטרטגיות ותרגול החלטות בריבר. בלי הרשמה, הטווחים וההתקדמות נשמרים בדפדפן.',
         url: 'https://river-poker-lab.onrender.com'
       },
       {
@@ -21,11 +21,13 @@ window.PROJECTS = [
       },
       {
         name: 'River Bankroll', status: 'live', statusText: 'באוויר · בטא', image: 'img/bankroll.jpg',
-        description: 'יומן בנקרול פרטי: תוצאות, הפקדות ומשיכות, יתרה וגרפים.'
+        description: 'יומן בנקרול פרטי: תוצאות, הפקדות ומשיכות, יתרה וגרפים. בלי הרשמה, הנתונים נשמרים בדפדפן.',
+        url: 'https://river-bankroll.onrender.com'
       },
       {
         name: 'River Home Cash', status: 'live', statusText: 'באוויר · בטא', image: 'img/home-cash.jpg',
-        description: 'ניהול משחק קאש ביתי: כניסות, ריבאיים, יציאות וחישוב מי מעביר למי.'
+        description: 'ניהול משחק קאש ביתי: כניסות, ריבאיים, יציאות וחישוב מי מעביר למי. בלי הרשמה, הנתונים נשמרים בדפדפן.',
+        url: 'https://river-home-cash.onrender.com'
       },
       {
         name: 'River Tournaments', status: 'dev', statusText: 'בפיתוח · דמו', image: 'img/tournaments.jpg',
