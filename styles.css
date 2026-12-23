@@ -74,3 +74,10 @@ nav a:hover { color: var(--ink); }
 .timeline li { display: grid; grid-template-columns: 7.5em minmax(0, 1fr); gap: 12px; padding-block: 10px; border-bottom: 1px solid var(--line); }
 .timeline time { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
 footer { padding-block: 28px; color: var(--muted); border-top: 1px solid var(--line); }
+
+.demo { padding-block: 32px 48px; }
+.demo button { font: 600 1rem var(--body); cursor: pointer; }
+.demo figure { margin: 16px 0 0; }
+.demo img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); }
+.demo figcaption { padding-top: 12px; max-width: 70ch; }
+.demo figcaption strong { display: block; }

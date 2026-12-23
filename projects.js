@@ -31,7 +31,8 @@ window.PROJECTS = [
       },
       {
         name: 'River Tournaments', status: 'dev', statusText: 'בפיתוח · דמו', image: 'img/tournaments.jpg',
-        description: 'ניהול טורנירים למועדון, בעברית: הרשמה והושבה, שעון בליינדים, עמדות פלור, קופה ודילר, תצוגת קהל ופרסים.'
+        description: 'ניהול טורנירים למועדון, בעברית: הרשמה והושבה, שעון בליינדים, עמדות פלור, קופה ודילר, תצוגת קהל ופרסים.',
+        url: 'demo.html', linkText: 'צפייה בדמו'
       }
     ]
   },
@@ -40,14 +41,14 @@ window.PROJECTS = [
     name: 'Touchline Career',
     tagline: 'משחק ניהול כדורגל לנייד, שעובד גם בלי אינטרנט',
     description: 'קריירת מאמן לשחקן יחיד: בחירת מועדון, הרכב וטקטיקה, משחק חי במגרש דו-ממדי, שוק העברות, עונות עם עליות וירידות וגביעים אירופיים. האפליקציה ניתנת להתקנה (PWA) והשמירה נשארת במכשיר.',
-    status: 'dev', statusText: 'אלפא · בפיתוח',
+    status: 'live', statusText: 'באוויר · אלפא',
     tech: ['React', 'TypeScript', 'Vite', 'PWA'],
     accent: '#2f8f5b',
     images: [
       { src: 'img/touchline-match.jpg', alt: 'משחק חי במגרש דו-ממדי ב-Touchline Career' },
       { src: 'img/touchline-lineup.jpg', alt: 'בחירת הרכב ומערך לפני משחק' }
     ],
-    links: []
+    links: [{ label: 'כניסה למשחק', url: 'https://touchline-career.boundlesssesame3.chatgpt.site/' }]
   },
   {
     id: 'beyachad',

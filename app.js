@@ -13,7 +13,7 @@
     p.image && el('div', { className: 'shot' }, [image(p.image, `צילום מסך של ${p.name}`)]),
     el('div', { className: 'product-head' }, [el('h3', { textContent: p.name, dir: 'auto' }), status(p)]),
     el('p', { textContent: p.description }),
-    p.url && el('a', { className: 'more', href: p.url, textContent: `פתיחת ${p.name}` }),
+    p.url && el('a', { className: 'more', href: p.url, textContent: p.linkText || `פתיחת ${p.name}` }),
     p.repo && el('a', { className: 'more', href: p.repo, textContent: 'קוד ב-GitHub' })
   ]);
 
